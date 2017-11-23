@@ -1,7 +1,4 @@
-Welcome to the GrimBouncer-CSEC462-2171-Tan-Alavez wiki!
-
 # Usage
-***
 1) Run grimb.py from Python's IDLE
 
 BrowserHistoryView will then create the initial CSV
